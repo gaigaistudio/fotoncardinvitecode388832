@@ -6,4 +6,4 @@
 
 在注册账户时，邀请码那里输入388832就可以啦！
 
-![FotonCard邀请码388832](fotoncard-invite-code-388832.jpg]
+![FotonCard邀请码388832](fotoncard-invite-code-388832.jpg)
